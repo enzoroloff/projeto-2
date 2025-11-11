@@ -1,0 +1,49 @@
+body{
+  font-family: "Playfair Display", serif;
+  background-color: rgb(47, 216, 216);
+  
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(211, 20, 134);
+}
+
+header > img{
+  width: 100px;
+}
+
+ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+li{
+  margin: 1rem;
+  border: 1px solid black;
+  background-color: aliceblue;
+  position: relative;
+  width: 290px;
+}
+
+li > img{
+  width: 290px;
+}
+
+.botao_comprar {
+  display: block;
+  width: 50px;
+  position: absolute;
+  right: 5px;
+  bottom: 10px;
+}
+
+.botao_comprar > img {
+  display: block;
+  width: 100%;
+}
+
